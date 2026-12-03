@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>800</width><height>550</height></rect></property>
+  <property name="windowTitle"><string>MainWindow</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <layout class="QGridLayout" name="gridLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="labelA"><property name="text"><string>Nummer A:</string></property></widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLineEdit" name="lineEditA"><property name="text"><string>111111</string></property></widget>
+      </item>
+      <item row="0" column="2">
+       <widget class="QLabel" name="labelB"><property name="text"><string>Nummer B:</string></property></widget>
+      </item>
+      <item row="0" column="3">
+       <widget class="QLineEdit" name="lineEditB"><property name="text"><string>123456</string></property></widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QPushButton" name="btnPlus"><property name="text"><string>A + B</string></property></widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QPushButton" name="btnMinus"><property name="text"><string>A - B</string></property></widget>
+      </item>
+      <item row="1" column="2">
+       <widget class="QPushButton" name="btnMal"><property name="text"><string>A * B</string></property></widget>
+      </item>
+      <item row="1" column="3">
+       <widget class="QPushButton" name="btnDurch"><property name="text"><string>A / B</string></property></widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="labelQint8"><property name="text"><string>qint8</string></property></widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QLabel" name="labelQint16"><property name="text"><string>qint16</string></property></widget>
+      </item>
+      <item row="2" column="2">
+       <widget class="QLabel" name="labelQint32"><property name="text"><string>qint32</string></property></widget>
+      </item>
+      <item row="2" column="3">
+       <widget class="QLabel" name="labelBig"><property name="text"><string>BigNumber</string></property></widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QLabel" name="lblQint8"><property name="text"><string>-</string></property></widget>
+      </item>
+      <item row="3" column="1">
+       <widget class="QLabel" name="lblQint16"><property name="text"><string>-</string></property></widget>
+      </item>
+      <item row="3" column="2">
+       <widget class="QLabel" name="lblQint32"><property name="text"><string>-</string></property></widget>
+      </item>
+      <item row="3" column="3">
+       <widget class="QLabel" name="lblBigNumber"><property name="text"><string>-</string></property></widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QTableWidget" name="tableWidget"/>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

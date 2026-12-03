@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/bilder">
+        <file alias="kreuz.png">bilder/kreuz.png</file>
+        <file alias="stern.png">bilder/stern.png</file>
+        <file alias="leer.png">bilder/leer.png</file>
+    </qresource>
+</RCC>

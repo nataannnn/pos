@@ -1,0 +1,9 @@
+Nach dem Bauen der Bibliotheken hierher KOPIEREN:
+
+lib/shared/   <- tinyxml2.dll + libtinyxml2.a   (aus TinyXml2Shared/build/.../debug/)
+lib/static/   <- libtinyxml2.a                  (aus TinyXml2Static/build/.../debug/)
+
+tinyxml2.h liegt schon in beiden Ordnern.
+
+Bei der DLL-Variante zusaetzlich: tinyxml2.dll neben XmlExplorer.exe kopieren
+(XmlExplorer/build/.../debug/), sonst startet das Programm nicht.

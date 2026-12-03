@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schule name="HTL" ort="Wien">
+    <klasse name="5BHIF" raum="E12">
+        <schueler id="1" vorname="Anna" nachname="Huber">sehr gut</schueler>
+        <schueler id="2" vorname="Ben" nachname="Kraus">gut</schueler>
+        <lehrer kuerzel="SCH" fach="POS"/>
+    </klasse>
+    <klasse name="4AHIF" raum="E08">
+        <schueler id="3" vorname="Clara" nachname="Wolf"/>
+    </klasse>
+    <notiz>Dies ist ein Beispiel fuer den XML-Explorer.</notiz>
+</schule>
