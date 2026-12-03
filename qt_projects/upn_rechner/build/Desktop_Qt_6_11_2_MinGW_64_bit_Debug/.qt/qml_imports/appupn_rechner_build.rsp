@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/gamer/qt_projects/upn_rechner
+-cmake-output
+-output-file
+C:/Users/gamer/qt_projects/upn_rechner/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/qml_imports/appupn_rechner_build.cmake
+-importPath
+C:/Users/gamer/qt_projects/upn_rechner/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug
+-importPath
+C:/Users/gamer/qt_projects/upn_rechner/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/upn_rechner
+-importPath
+C:/Qt/6.11.2/mingw_64/qml
+-qrcFiles
+C:/Users/gamer/qt_projects/upn_rechner/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/qmake_upn_rechner.qrc
+C:/Users/gamer/qt_projects/upn_rechner/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/appupn_rechner_raw_qml_0.qrc

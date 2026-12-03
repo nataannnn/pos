@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/upn_rechner/">
+    <file alias="Main.qml">C:/Users/gamer/qt_projects/upn_rechner/Main.qml</file>
+  </qresource>
+</RCC>
+

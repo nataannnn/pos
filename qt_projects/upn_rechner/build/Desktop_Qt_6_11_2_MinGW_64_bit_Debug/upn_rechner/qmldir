@@ -1,0 +1,6 @@
+module upn_rechner
+typeinfo appupn_rechner.qmltypes
+prefer :/qt/qml/upn_rechner/
+Main 254.0 Main.qml
+depends QtQuick
+

@@ -1,0 +1,223 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-95ce4815dde190ea6fd2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "upn_rechner",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-05e4ef32ca571df705f3.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-842c1c93a3538ebd6f64.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-5438c501c9e9e03ab5bd.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-72e93060a7527cf57bd1.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-a6ffdcb17d2c5207eb79.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appupn_rechner::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appupn_rechner-Debug-18ea0232e6a818442404.json",
+					"name" : "appupn_rechner",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appupn_rechner_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appupn_rechner_autogen-Debug-8eba5f839f7db77f33ff.json",
+					"name" : "appupn_rechner_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appupn_rechner_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appupn_rechner_autogen_timestamp_deps-Debug-f13c67af3eb9ce1f1766.json",
+					"name" : "appupn_rechner_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appupn_rechner_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appupn_rechner_copy_qml-Debug-990abe80e955f63344ed.json",
+					"name" : "appupn_rechner_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appupn_rechner_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appupn_rechner_copy_res-Debug-dcca1566a1f05b77d604.json",
+					"name" : "appupn_rechner_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appupn_rechner_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appupn_rechner_qmlimportscan-Debug-df71c6ea9c0a13ac8c51.json",
+					"name" : "appupn_rechner_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appupn_rechner_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appupn_rechner_qmllint-Debug-836d2f3a0aa005800c39.json",
+					"name" : "appupn_rechner_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appupn_rechner_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appupn_rechner_qmllint_json-Debug-b70c4d84b98fefeeae20.json",
+					"name" : "appupn_rechner_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appupn_rechner_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appupn_rechner_qmllint_module-Debug-bb5c7625e445305b0eb7.json",
+					"name" : "appupn_rechner_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appupn_rechner_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appupn_rechner_qmltyperegistration-Debug-1bd610a42dd0672f5e7b.json",
+					"name" : "appupn_rechner_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Debug-779cb9133f95ae3e7371.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Debug-35085f724684416f1bf9.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-37cab2a9829ee01fa7b9.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appupn_rechner_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appupn_rechner_aotstats_target-Debug-c560a8d4ef44e8d5aaf1.json",
+					"name" : "module_appupn_rechner_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/gamer/qt_projects/upn_rechner/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug",
+		"source" : "C:/Users/gamer/qt_projects/upn_rechner"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

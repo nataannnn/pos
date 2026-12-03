@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+9e2717850275a2ed76b57c02adfd5f9e CMakeFiles/tictactoe_autogen
+762453ed1b46abf7f6d2c4bc364ee207 tictactoe_autogen/EWIEGA46WW/qrc_stern.cpp
+bbaf0753d53cc29266f56fbc53b1a291 tictactoe_autogen/timestamp

@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-1162388b316d622eeaa3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "taschenrechner",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "taschenrechner::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-taschenrechner-Debug-dc98de6fec3f754a7885.json",
+					"name" : "taschenrechner",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "taschenrechner_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-taschenrechner_autogen-Debug-e3bbdd5d1aafc2ffbef2.json",
+					"name" : "taschenrechner_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "taschenrechner_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-taschenrechner_autogen_timestamp_deps-Debug-5e7790cc5c8d4ae02b21.json",
+					"name" : "taschenrechner_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/gamer/qt_projects/taschenrechner/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug",
+		"source" : "C:/Users/gamer/qt_projects/taschenrechner"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

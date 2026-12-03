@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  ".qt/rcc/qrc_appupn_rechner_raw_qml_0.cpp"
+  ".qt/rcc/qrc_qmake_upn_rechner.cpp"
+  ".rcc/qmlcache/appupn_rechner_Main_qml.cpp"
+  ".rcc/qmlcache/appupn_rechner_Main_qml.cpp.aotstats"
+  ".rcc/qmlcache/appupn_rechner_qmlcache_loader.cpp"
+  "CMakeFiles/appupn_rechner_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/appupn_rechner_autogen.dir/ParseCache.txt"
+  "appupn_rechner_autogen"
+  "CMakeFiles/appupn_rechner.dir/appupn_rechner_autogen/mocs_compilation.cpp.obj"
+  "CMakeFiles/appupn_rechner.dir/appupn_rechner_autogen/mocs_compilation.cpp.obj.d"
+  "CMakeFiles/appupn_rechner.dir/appupn_rechner_qmltyperegistrations.cpp.obj"
+  "CMakeFiles/appupn_rechner.dir/appupn_rechner_qmltyperegistrations.cpp.obj.d"
+  "CMakeFiles/appupn_rechner.dir/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/qrc_appupn_rechner_raw_qml_0.cpp.obj"
+  "CMakeFiles/appupn_rechner.dir/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/qrc_appupn_rechner_raw_qml_0.cpp.obj.d"
+  "CMakeFiles/appupn_rechner.dir/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/qrc_qmake_upn_rechner.cpp.obj"
+  "CMakeFiles/appupn_rechner.dir/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/qrc_qmake_upn_rechner.cpp.obj.d"
+  "CMakeFiles/appupn_rechner.dir/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.rcc/qmlcache/appupn_rechner_Main_qml.cpp.obj"
+  "CMakeFiles/appupn_rechner.dir/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.rcc/qmlcache/appupn_rechner_Main_qml.cpp.obj.d"
+  "CMakeFiles/appupn_rechner.dir/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.rcc/qmlcache/appupn_rechner_qmlcache_loader.cpp.obj"
+  "CMakeFiles/appupn_rechner.dir/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.rcc/qmlcache/appupn_rechner_qmlcache_loader.cpp.obj.d"
+  "CMakeFiles/appupn_rechner.dir/main.cpp.obj"
+  "CMakeFiles/appupn_rechner.dir/main.cpp.obj.d"
+  "appupn_rechner.exe"
+  "appupn_rechner.exe.manifest"
+  "appupn_rechner.pdb"
+  "appupn_rechner_autogen/mocs_compilation.cpp"
+  "appupn_rechner_autogen/timestamp"
+  "appupn_rechner_qmltyperegistrations.cpp"
+  "libappupn_rechner.dll.a"
+  "meta_types/appupn_rechner_json_file_list.txt"
+  "meta_types/appupn_rechner_json_file_list.txt.timestamp"
+  "meta_types/qt6appupn_rechner_metatypes.json"
+  "meta_types/qt6appupn_rechner_metatypes.json.gen"
+  "upn_rechner/appupn_rechner.qmltypes"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/appupn_rechner.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
